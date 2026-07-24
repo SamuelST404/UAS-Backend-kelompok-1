@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+    <meta name="description" content="Aplikasi frontend modern menggunakan Node.js dan Express.">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/" class="logo">Node<span>App</span></a>
+            <ul class="nav-links">
+                <li><a href="/" class="<%= typeof path !== 'undefined' && path === '/' ? 'active' : '' %>">Beranda</a></li>
+                <li><a href="/about" class="<%= typeof path !== 'undefined' && path === '/about' ? 'active' : '' %>">Tentang Kami</a></li>
+                <li><a href="/contact" class="<%= typeof path !== 'undefined' && path === '/contact' ? 'active' : '' %>">Kontak</a></li>
+                <li id="authLinkContainer"></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+    <script src="/js/header.js"></script>

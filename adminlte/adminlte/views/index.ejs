@@ -1,0 +1,20 @@
+<%- include('partials/header') %>
+
+        <section class="hero">
+            <!-- Menerima pesan dinamis -->
+            <h1><%= welcomeMessage %></h1>
+            <p>Ini adalah halaman utama aplikasi frontend Anda. Dibangun dengan menggunakan Express.js sebagai routing dengan desain antarmuka modern, gelap, dan elegan.</p>
+            <a href="/about" class="btn">Pelajari Lebih Lanjut</a>
+        </section>
+
+        <section class="card-container">
+            <!-- Melakukan perulangan array data features dari pageController -->
+            <% features.forEach(function(feature) { %>
+                <div class="card">
+                    <h3><%= feature.title %></h3>
+                    <p><%= feature.desc %></p>
+                </div>
+            <% }); %>
+        </section>
+
+<%- include('partials/footer') %>
